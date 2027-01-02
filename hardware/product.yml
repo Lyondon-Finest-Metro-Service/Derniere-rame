@@ -11,6 +11,7 @@ description:
     - Donner une station d'arrivée, recevoir l'heure à laquelle il faut être sur le quai. Pas une minute de plus.
   en:
     - Give a destination station, get the time you need to be on the platform. Not a minute later.
+icon: icon.png
 poster: poster.png
 posterAlt:
   fr: Une seule fenêtre allumée dans une rame, la nuit.
